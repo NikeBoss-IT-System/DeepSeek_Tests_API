@@ -1,11 +1,11 @@
-package com.aistyle.switch
+package com.aistyle.aistyleswitch
 
 import android.content.Context
 
 object KeyStore {
     private const val PREFS = "ai_style_prefs"
     private const val KEY_API = "api_key"
-    private const val KEY_STYLE = "custom_style" // "provider:DeepSeek" или "custom:Name:#RRGGBB:#RRGGBB"
+    private const val KEY_STYLE = "custom_style"
 
     fun saveKey(ctx: Context, key: String) {
         ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
