@@ -1,4 +1,4 @@
-package com.aistyle.switch
+package com.aistyle.aistyleswitch
 
 import androidx.compose.ui.graphics.Color
 
