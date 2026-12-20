@@ -1,4 +1,4 @@
-package com.aistyle.switch
+package com.aistyle.aistyleswitch
 
 import android.app.AlarmManager
 import android.app.PendingIntent
@@ -16,7 +16,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import com.aistyle.switch.ui.*
+import com.aistyle.aistyleswitch.ui.*
 import kotlin.system.exitProcess
 
 class MainActivity : ComponentActivity() {
@@ -50,7 +50,6 @@ class MainActivity : ComponentActivity() {
                             }
                         )
                         theme == null && !needStylePick -> {
-                            // Определяем провайдера и пытаемся авто-подобрать стиль
                             val detected = ProviderDetector.detect(apiKey!!)
                             val preset = ThemeCatalog.presets.firstOrNull {
                                 it.id.equals(detected.displayName, true) ||
