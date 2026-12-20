@@ -1,16 +1,15 @@
-package com.aistyle.switch.ui
+package com.aistyle.aistyleswitch.ui
 
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.Canvas
-import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.Stroke
-import com.aistyle.switch.AnimStyle
-import com.aistyle.switch.ThemeSpec
+import com.aistyle.aistyleswitch.AnimStyle
+import com.aistyle.aistyleswitch.ThemeSpec
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.sin
