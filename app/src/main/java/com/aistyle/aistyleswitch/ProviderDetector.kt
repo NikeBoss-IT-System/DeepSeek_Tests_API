@@ -1,4 +1,4 @@
-package com.aistyle.switch
+package com.aistyle.aistyleswitch
 
 enum class Provider(val displayName: String, val prefixHint: String) {
     DEEPSEEK("DeepSeek", "sk-..."),
@@ -23,7 +23,7 @@ object ProviderDetector {
             k.startsWith("xai-") -> Provider.GROK
             k.startsWith("pplx-") -> Provider.PERPLEXITY
             k.startsWith("tgp_") -> Provider.TOGETHER
-            k.startsWith("sk-") -> Provider.OPENAI // DeepSeek тоже sk-, уточняем по длине
+            k.startsWith("sk-") -> Provider.OPENAI
             else -> Provider.UNKNOWN
         }
     }
