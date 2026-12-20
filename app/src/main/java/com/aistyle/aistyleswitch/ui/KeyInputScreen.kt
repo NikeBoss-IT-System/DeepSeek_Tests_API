@@ -1,4 +1,4 @@
-package com.aistyle.switch.ui
+package com.aistyle.aistyleswitch.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
