@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.aistyle.switch"
+    namespace = "com.aistyle.aistyleswitch"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.aistyle.switch"
+        applicationId = "com.aistyle.aistyleswitch"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
@@ -16,7 +16,6 @@ android {
     }
 
     signingConfigs {
-        // Используем debug-подпись, чтобы release APK ставился на телефон
         getByName("debug")
     }
 
