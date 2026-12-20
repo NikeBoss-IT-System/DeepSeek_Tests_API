@@ -1,4 +1,4 @@
-package com.aistyle.switch.ui
+package com.aistyle.aistyleswitch.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -13,7 +13,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.aistyle.switch.ThemeSpec
+import com.aistyle.aistyleswitch.ThemeSpec
 
 @Composable
 fun DashboardScreen(theme: ThemeSpec, onReset: () -> Unit) {
@@ -55,7 +55,6 @@ fun DashboardScreen(theme: ThemeSpec, onReset: () -> Unit) {
 
             Spacer(Modifier.height(28.dp))
 
-            // Имитация интерфейса нейросети
             Column(
                 Modifier
                     .fillMaxWidth()
